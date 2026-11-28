@@ -29,16 +29,18 @@ private object AudioVastUrlFingerprint : Fingerprint(
 @Suppress("unused")
 val skipKickerMediaPrerollsPatch = patch(
     name = "Skip Kicker Media Prerolls",
-    description = "Experimental: skips generated video/audio ad URLs; may affect media playback.",
+    description = "Experimental: omits video/audio ad tags; verify playback across videos and podcasts.",
     default = false
 ) {
     compatibleWith(kickerCompatibility)
 
     execute {
-        // These methods have local registers; return an empty string instead
-        // of producing a VAST advertising URL. Do not modify media entitlement.
+        // Keep the behavior of kicker's built-in KAdManagerNoAds:
+        // a null ad-tag means no ads. Returning "" makes some players try
+        // to load an invalid ad URI and may abort content playback.
+        // Both target methods have local register v0; no extra registers needed.
         val noAdUrl = """
-            const-string v0, ""
+            const/4 v0, 0x0
             return-object v0
         """.trimIndent()
         VideoVastUrlFingerprint.method.addInstructions(0, noAdUrl)
