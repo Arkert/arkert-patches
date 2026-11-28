@@ -33,3 +33,25 @@ No premium feature unlock, purchase/license bypass, account modification, paywal
 8. Confirm purchase and premium article access are unchanged. Report any remaining ads by screen with a screenshot or corresponding log.
 
 Do not commit APK/XAPK files, proprietary decompiled assets, account data, or signing secrets. For new versions, repeat a DEX-method audit before widening compatibility.
+
+## Experimental automatic rejection of optional tracking
+
+`Auto-Reject Kicker Optional Tracking` is **off by default**. The optional patch targets the
+Usercentrics readiness callback in **7.15.2 (950)**. It attempts to refuse optional services
+only if `shouldCollectConsent` is true and **all** SDK consent histories are empty. The helper
+uses the installed Usercentrics SDK's `denyAllForTCF`/`denyAll` implementation and then leaves
+kicker's existing `KConsentGate` update callback intact. It does not write consent directly to kicker storage
+or grant subscription features.
+
+**Limitations and test gate:** This behavior was based on static APK analysis and is not yet
+confirmed on a freshly installed device. The app has a separate consent-or-pay/PUR onboarding
+flow; an SDK-level rejection might still leave that flow visible. Do not mistake an absent
+banner for a completed privacy decision. The underlying SDK API uses its own consent type and
+may record automatic rejection as an explicit interaction. Do not enable by default or merge
+into a stable release until this behavior is checked on a fresh test install.
+
+Test this optional patch separately with a clean test installation and verify that (1) optional
+vendor/purpose decisions are false after first launch, (2) they persist after restarting, (3)
+consent settings remain editable, (4) existing SDK and app-level decisions survive
+updating the patched app, and (5) PUR subscription and normal content access behave correctly.
+Never clear an existing app's data solely to test this without backing it up.
