@@ -1,3 +1,13 @@
+## [1.5.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.4.3...v1.5.0-dev.1) (2026-11-28)
+
+### ✨ New Features
+
+* add experimental kicker optional tracking rejection ([5c0ccf0](https://github.com/Arkert/arkert-patches/commit/5c0ccf0e84466fa299eb0e7edac208bb01e1ab3c))
+
+### 🐛 Bug Fixes
+
+* use null ad tags to avoid kicker media playback aborts ([a0d2913](https://github.com/Arkert/arkert-patches/commit/a0d2913e67d2b804f8c02f8036d57e6a4f794996))
+
 ## [1.4.0-dev.2](https://github.com/Arkert/arkert-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-28)
 
 ### 🐛 Bug Fixes
