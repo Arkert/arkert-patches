@@ -8,8 +8,9 @@ Personal Android patches compatible with Morphe.
 Arkert Patches is an independent collection of Android
 application patches built using the Morphe framework.
 
-The project starts with Comunio and may expand to
-other Android applications in the future.
+The project currently supports **Comunio** and **kicker**.
+See [Comunio](docs/comunio.md) and [kicker](docs/kicker.md) for
+version-specific patch coverage and test limitations.
 
 This project is not affiliated with or endorsed by
 the Morphe project or the developers of the patched apps.
@@ -25,7 +26,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.1.0](https://github.com/Arkert/arkert-patches/releases/tag/v1.1.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
+> **[v1.2.0-dev.1](https://github.com/Arkert/arkert-patches/releases/tag/v1.2.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;8 patches total
 <details open>
 <summary>📦 Comunio&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
@@ -43,6 +44,26 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | [Hide Banner Ads](#hide-banner-ads) | Prevents banner advertisements from loading in Comunio. |  |
 | [Hide Fullscreen Ads](#hide-fullscreen-ads) | Prevents interstitial ads from interrupting Comunio. |  |
 | [Hide Top Announcements](#hide-top-announcements) | Hides top announcements, including possible Plus promotions; may also hide important notices. |  |
+
+</details>
+
+<details open>
+<summary>📦 kicker&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
+<br>
+
+**Package name:** `com.netbiscuits.kicker`
+
+**🎯 Supported versions:**
+
+| 7.15.2 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Hide Kicker In-Feed Ads](#hide-kicker-in-feed-ads) | Suppresses native advertisement rendering in article and feed lists. |  |
+| [Hide Kicker Interstitial Ads](#hide-kicker-interstitial-ads) | Prevents kicker interstitials from loading and interrupting navigation. |  |
+| [Hide Kicker Sticky Ads](#hide-kicker-sticky-ads) | Stops sticky bottom advertisements from being added to the screen. |  |
+| [Skip Kicker Media Prerolls](#skip-kicker-media-prerolls) | Experimental: skips generated video/audio ad URLs; may affect media playback. |  |
 
 </details>
 

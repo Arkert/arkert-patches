@@ -1,3 +1,9 @@
+## [1.2.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-11-28)
+
+### ✨ New Features
+
+* add kicker 7.15.2 ad suppression patches ([a1dfaea](https://github.com/Arkert/arkert-patches/commit/a1dfaeac0ea6a5b76a7deaec472476215f90ce01))
+
 ## [1.1.0](https://github.com/Arkert/arkert-patches/compare/v1.0.0...v1.1.0) (2026-11-28)
 
 ### ✨ New Features
