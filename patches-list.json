@@ -1,7 +1,61 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.2.0",
+  "version": "1.3.0-dev.1",
   "patches": [
+    {
+      "name": "Collapse Bottom Ad Slot",
+      "description": "Collapses Comunio's bottom ad-only layout container to reclaim space.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "de.herrenabend_sport_verein.comuniodroid",
+          "name": "Comunio",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.12.86",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable Interstitial Prefetch",
+      "description": "Prevents Comunio from preloading AdMob, Ad Manager/Prebid and Ogury fullscreen ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "de.herrenabend_sport_verein.comuniodroid",
+          "name": "Comunio",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.12.86",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Hide Ad-Free Upsell",
       "description": "Hides the in-app purchase announcement for ad-free packages.",
