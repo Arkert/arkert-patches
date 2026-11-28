@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.1.0",
+  "version": "1.2.0-dev.1",
   "patches": [
     {
       "name": "Hide Ad-Free Upsell",
@@ -84,6 +84,102 @@
       "options": []
     },
     {
+      "name": "Hide Kicker In-Feed Ads",
+      "description": "Suppresses native advertisement rendering in article and feed lists.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.netbiscuits.kicker",
+          "name": "kicker",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.15.2",
+              "versionCodes": {
+                "ARM64_V8A": 950,
+                "ARMEABI_V7A": 950,
+                "X86_64": 950,
+                "X86": 950
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Kicker Interstitial Ads",
+      "description": "Prevents kicker interstitials from loading and interrupting navigation.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.netbiscuits.kicker",
+          "name": "kicker",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.15.2",
+              "versionCodes": {
+                "ARM64_V8A": 950,
+                "ARMEABI_V7A": 950,
+                "X86_64": 950,
+                "X86": 950
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Kicker Sticky Ads",
+      "description": "Stops sticky bottom advertisements from being added to the screen.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.netbiscuits.kicker",
+          "name": "kicker",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.15.2",
+              "versionCodes": {
+                "ARM64_V8A": 950,
+                "ARMEABI_V7A": 950,
+                "X86_64": 950,
+                "X86": 950
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Hide Top Announcements",
       "description": "Hides top announcements, including possible Plus promotions; may also hide important notices.",
       "default": false,
@@ -103,6 +199,38 @@
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Skip Kicker Media Prerolls",
+      "description": "Experimental: skips generated video/audio ad URLs; may affect media playback.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.netbiscuits.kicker",
+          "name": "kicker",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.15.2",
+              "versionCodes": {
+                "ARM64_V8A": 950,
+                "ARMEABI_V7A": 950,
+                "X86_64": 950,
+                "X86": 950
+              },
+              "isExperimental": false,
+              "minSdk": 24,
               "description": null
             }
           ]
