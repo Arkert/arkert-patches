@@ -1,3 +1,9 @@
+## [1.4.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-11-28)
+
+### ✨ New Features
+
+* add experimental kicker optional tracking rejection ([87a1694](https://github.com/Arkert/arkert-patches/commit/87a16947421ce3581fcdbfbceafe509485a1b96c))
+
 ## [1.3.0](https://github.com/Arkert/arkert-patches/compare/v1.2.0...v1.3.0) (2026-11-28)
 
 ### ✨ New Features
