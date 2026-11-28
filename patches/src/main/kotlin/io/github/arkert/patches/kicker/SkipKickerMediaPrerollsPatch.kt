@@ -29,8 +29,8 @@ private object AudioVastUrlFingerprint : Fingerprint(
 @Suppress("unused")
 val skipKickerMediaPrerollsPatch = patch(
     name = "Skip Kicker Media Prerolls",
-    description = "Experimental: omits video/audio ad tags; verify playback across videos and podcasts.",
-    default = false
+    description = "Skips video and audio ad tags for kicker 7.15.2.",
+    default = true
 ) {
     compatibleWith(kickerCompatibility)
 
