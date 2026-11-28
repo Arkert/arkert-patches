@@ -1,3 +1,9 @@
+## [1.4.2](https://github.com/Arkert/arkert-patches/compare/v1.4.1...v1.4.2) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* correct semantic-release backmerge config ([2d026de](https://github.com/Arkert/arkert-patches/commit/2d026de7642c584ffcfb1a4434fcd4fe717dcfea))
+
 ## [1.4.1](https://github.com/Arkert/arkert-patches/compare/v1.4.0...v1.4.1) (2026-11-28)
 
 ### 🐛 Bug Fixes
