@@ -1,3 +1,9 @@
+## [1.3.0](https://github.com/Arkert/arkert-patches/compare/v1.2.0...v1.3.0) (2026-11-28)
+
+### ✨ New Features
+
+* optimize Comunio ad loading and layout ([013c333](https://github.com/Arkert/arkert-patches/commit/013c3339a79801c0b360fec7ba9d342c1eeac334))
+
 ## [1.3.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.2.0...v1.3.0-dev.1) (2026-11-28)
 
 ### ✨ New Features
