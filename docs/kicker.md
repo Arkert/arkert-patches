@@ -8,7 +8,7 @@
 - Source inspected: user-provided APKPure XAPK with `base` + `arm64_v8a`, `de`, and `xxhdpi` splits
 - Minimum SDK: **24**, target SDK: **37** (from XAPK metadata)
 
-The implementation uses APK-specific method signatures obtained from the provided DEX files, not guesses about ad SDKs. These patches have **not yet been applied to the APK or tested on a real device**. They are not verified for other app builds.
+The implementation uses APK-specific method signatures obtained from the provided DEX files, not guesses about ad SDKs. The user has tested media-preroll suppression on Android: some videos worked but others returned to the home screen with the previous empty-string implementation. The corrected behavior below is **not yet device-verified**. Patches are not verified for other app builds.
 
 ## Available patches
 
@@ -17,7 +17,7 @@ The implementation uses APK-specific method signatures obtained from the provide
 | Hide Kicker Interstitial Ads | **On** | Skips `KGoogleAdManager.J(Context,String,String,Map)` (request) and `.L(Activity)` (display) | Does not target every possible mediated SDK integration |
 | Hide Kicker In-Feed Ads | **On** | Skips `KAdBanner.c(...)` (RecyclerView binding) and `KCUiBannerCompose.a(...)` (Compose banner renderer) | Some blank feed slots may remain; other native widgets or web ads may exist |
 | Hide Kicker Sticky Ads | **On** | Skips `KIAddonActivityAds.v1(View)` (ad view attachment) | A banner may still be prefetched before display |
-| Skip Kicker Media Prerolls | **Off** | Returns empty strings from `KGoogleAdManager.H(...)` (video VAST) and `KAbsAdManager.x(String)` (audio VAST) | **Experimental**: can affect video/audio playback; turn on only if needed and test carefully |
+| Skip Kicker Media Prerolls | **Off** | Returns `null` ad-tag URLs from `KGoogleAdManager.H(...)` (video VAST) and `KAbsAdManager.x(String)` (audio VAST) | **Experimental**: can affect video/audio playback; turn on only if needed and test carefully |
 
 No premium feature unlock, purchase/license bypass, account modification, paywall removal or analytics/consent spoofing is included. Labels for paid-only articles remain visible. Advertising embedded in webpages, Taboola widgets, or remote content may not be removed by these native-code patches.
 
@@ -55,3 +55,36 @@ vendor/purpose decisions are false after first launch, (2) they persist after re
 consent settings remain editable, (4) existing SDK and app-level decisions survive
 updating the patched app, and (5) PUR subscription and normal content access behave correctly.
 Never clear an existing app's data solely to test this without backing it up.
+
+
+## Video/audio preroll regression and fix (2026-11-28)
+
+The previous experimental preroll patch returned an **empty string** as the VAST tag.
+This caused some videos to close and return to the app's home screen; others played.
+On the inspected 7.15.2 DEX, the app's own `KAdManagerNoAds.u(...)` and `.x(...)`
+return **`null`**, not an empty string, for both media-ad tag requests.
+The podcast playback builder (`ac4.invokeSuspend`) checks for `null` before
+creating a Media3 `AdsConfiguration`: an empty string does not skip that step.
+
+The revised patch returns `null` from the two app-specific ad-tag methods.
+It does not patch player error handlers, video content URLs, playback state
+machines, purchases or account entitlements. This is still **experimental**.
+
+Device regression checklist (separate from other patches):
+
+1. Record at least two videos that previously returned to the home screen, plus two that already worked.
+2. Apply the new **dev** bundle to a fresh, unmodified kicker 7.15.2 (950) XAPK.
+3. Enable *Skip Kicker Media Prerolls* explicitly. Confirm no unexpected navigation, content start, seek, pause, end, replay, background/resume.
+4. Check podcasts/audio playback separately, including next/previous items.
+5. Compare with the original app; any playback failure is a release blocker. Keep the patch off by default until confirmed.
+
+## Consent versus PUR onboarding
+
+The free first-run screen shown by the user offers **consent to advertising/tracking**
+or a paid PUR subscription; it does not visibly offer a free "reject all" option.
+Usercentrics SDK consent state, kicker's `KConsentGate` and the PUR/onboarding access
+flow are separate mechanisms. The experimental Usercentrics auto-rejection patch
+cannot be considered to bypass the PUR screen or to guarantee tracking-free access.
+It remains opt-in on dev only. **Do not auto-accept tracking or fabricate subscription state.**
+A privacy-only follow-up must verify individual SDK/vendor decisions and actual
+network behavior independently of whether the PUR screen disappears.
