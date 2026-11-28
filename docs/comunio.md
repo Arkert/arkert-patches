@@ -23,3 +23,11 @@ These patches **do not** unlock Plus/Pro features, bypass payments, or change ac
 - Check that no purchasing entitlements were modified and report any crash or residual ads before claiming full coverage.
 
 Do not commit proprietary APK/XAPK input files, decompiled app assets, or private signing keys.
+
+## Further candidate improvements (not implemented)
+
+- Remove empty space left behind by advertisement placeholders, if a device test confirms it remains.
+- Suppress remaining ad prefetch/network requests without touching account entitlements or unrelated SDK initialization.
+- Hide additional Plus purchase **promotions** only after identifying the exact view; do not alter Plus feature access.
+
+Only ship these after inspecting the target version and validating the affected user flows.
