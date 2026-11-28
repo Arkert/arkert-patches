@@ -25,9 +25,9 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0](https://github.com/Arkert/arkert-patches/releases/tag/v1.0.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+> **[v1.1.0-dev.1](https://github.com/Arkert/arkert-patches/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;4 patches total
 <details open>
-<summary>📦 Comunio&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Comunio&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
 <br>
 
 **Package name:** `de.herrenabend_sport_verein.comuniodroid`
@@ -39,7 +39,10 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
+| [Hide Ad-Free Upsell](#hide-ad-free-upsell) | Hides the in-app purchase announcement for ad-free packages. |  |
 | [Hide Banner Ads](#hide-banner-ads) | Prevents banner advertisements from loading in Comunio. |  |
+| [Hide Fullscreen Ads](#hide-fullscreen-ads) | Prevents interstitial ads from interrupting Comunio. |  |
+| [Hide Top Announcements](#hide-top-announcements) | Hides top announcements, including possible Plus promotions; may also hide important notices. |  |
 
 </details>
 
