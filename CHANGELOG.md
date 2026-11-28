@@ -1,3 +1,9 @@
+## [1.4.3](https://github.com/Arkert/arkert-patches/compare/v1.4.2...v1.4.3) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* flatten backmerge plugin configuration ([6434263](https://github.com/Arkert/arkert-patches/commit/64342636d277b29e03dd2951a3443cd0c8556088))
+
 ## [1.4.2](https://github.com/Arkert/arkert-patches/compare/v1.4.1...v1.4.2) (2026-11-28)
 
 ### 🐛 Bug Fixes

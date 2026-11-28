@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-28T12:09:09",
-  "description": "## [1.4.2](https://github.com/Arkert/arkert-patches/compare/v1.4.1...v1.4.2) (2026-11-28)\n\n### 🐛 Bug Fixes\n\n* correct semantic-release backmerge config ([057f790](https://github.com/Arkert/arkert-patches/commit/057f7907b60acdd0802e18b02a2a6c13c54d6f1c))",
-  "download_url": "https://github.com/Arkert/arkert-patches/releases/download/v1.4.2/patches-1.4.2.mpp",
+  "created_at": "2026-11-28T12:11:24",
+  "description": "## [1.4.3](https://github.com/Arkert/arkert-patches/compare/v1.4.2...v1.4.3) (2026-11-28)\n\n### 🐛 Bug Fixes\n\n* flatten backmerge plugin configuration ([6434263](https://github.com/Arkert/arkert-patches/commit/64342636d277b29e03dd2951a3443cd0c8556088))",
+  "download_url": "https://github.com/Arkert/arkert-patches/releases/download/v1.4.3/patches-1.4.3.mpp",
   "signature_download_url": "",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "public_key": "bIbmw2gm+OE2WP/PCnvMHfSs+IKx2u9JFyrALd4kDVw="
 }
