@@ -1,3 +1,9 @@
+## [1.4.0](https://github.com/Arkert/arkert-patches/compare/v1.3.1...v1.4.0) (2026-11-28)
+
+### ✨ New Features
+
+* enable kicker media preroll suppression by default ([2fb9f4e](https://github.com/Arkert/arkert-patches/commit/2fb9f4eb14bba8392aef0d0d6ba6db336b0f2da1))
+
 ## [1.3.1](https://github.com/Arkert/arkert-patches/compare/v1.3.0...v1.3.1) (2026-11-28)
 
 ### 🐛 Bug Fixes
