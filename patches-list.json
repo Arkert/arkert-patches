@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.4.0-dev.1",
+  "version": "1.4.0-dev.2",
   "patches": [
     {
       "name": "Auto-Reject Kicker Optional Tracking",
@@ -294,7 +294,7 @@
     },
     {
       "name": "Skip Kicker Media Prerolls",
-      "description": "Experimental: skips generated video/audio ad URLs; may affect media playback.",
+      "description": "Experimental: omits video/audio ad tags; verify playback across videos and podcasts.",
       "default": false,
       "category": null,
       "compatiblePackages": [
