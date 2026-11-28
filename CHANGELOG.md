@@ -1,3 +1,9 @@
+## [1.3.1](https://github.com/Arkert/arkert-patches/compare/v1.3.0...v1.3.1) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* prevent kicker media playback aborts ([c8c6ec5](https://github.com/Arkert/arkert-patches/commit/c8c6ec55fbcf42a1161737c7cfbac45024f520be))
+
 ## [1.3.0](https://github.com/Arkert/arkert-patches/compare/v1.2.0...v1.3.0) (2026-11-28)
 
 ### ✨ New Features
