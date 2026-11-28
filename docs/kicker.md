@@ -8,7 +8,7 @@
 - Source inspected: user-provided APKPure XAPK with `base` + `arm64_v8a`, `de`, and `xxhdpi` splits
 - Minimum SDK: **24**, target SDK: **37** (from XAPK metadata)
 
-The implementation uses APK-specific method signatures obtained from the provided DEX files, not guesses about ad SDKs. The user has tested media-preroll suppression on Android: some videos worked but others returned to the home screen with the previous empty-string implementation. The corrected behavior below is **not yet device-verified**. Patches are not verified for other app builds.
+The implementation uses APK-specific method signatures obtained from the provided DEX files, not guesses about ad SDKs. The corrected `Skip Kicker Media Prerolls` patch was tested on kicker 7.15.2 (950) on Android: several videos (including previously failing ones) and podcasts worked without reported playback errors. This is limited user acceptance testing, not verification of every content type or future app build.
 
 ## Available patches
 
@@ -17,7 +17,7 @@ The implementation uses APK-specific method signatures obtained from the provide
 | Hide Kicker Interstitial Ads | **On** | Skips `KGoogleAdManager.J(Context,String,String,Map)` (request) and `.L(Activity)` (display) | Does not target every possible mediated SDK integration |
 | Hide Kicker In-Feed Ads | **On** | Skips `KAdBanner.c(...)` (RecyclerView binding) and `KCUiBannerCompose.a(...)` (Compose banner renderer) | Some blank feed slots may remain; other native widgets or web ads may exist |
 | Hide Kicker Sticky Ads | **On** | Skips `KIAddonActivityAds.v1(View)` (ad view attachment) | A banner may still be prefetched before display |
-| Skip Kicker Media Prerolls | **Off** | Returns `null` ad-tag URLs from `KGoogleAdManager.H(...)` (video VAST) and `KAbsAdManager.x(String)` (audio VAST) | **Experimental**: can affect video/audio playback; turn on only if needed and test carefully |
+| Skip Kicker Media Prerolls | **On** | Returns `null` ad-tag URLs from `KGoogleAdManager.H(...)` (video VAST) and `KAbsAdManager.x(String)` (audio VAST) | Device-tested on selected videos and podcasts in 7.15.2; monitor other playback scenarios |
 
 No premium feature unlock, purchase/license bypass, account modification, paywall removal or analytics/consent spoofing is included. Labels for paid-only articles remain visible. Advertising embedded in webpages, Taboola widgets, or remote content may not be removed by these native-code patches.
 
@@ -29,7 +29,7 @@ No premium feature unlock, purchase/license bypass, account modification, paywal
 4. Navigate repeatedly to test interstitial suppression; rotate the screen and background/resume the app.
 5. Open several articles, including feed elements rendered with RecyclerView and Compose, to check the two feed paths.
 6. Test sticky/banner positions on multiple screens. Record ad-network and UI regressions separately.
-7. Only then, as a **separate test**, enable `Skip Kicker Media Prerolls`. Verify both media start/seek/end/error flows; disable immediately if playback breaks.
+7. `Skip Kicker Media Prerolls` is enabled by default for 7.15.2. Verify video and podcast start/seek/pause/replay/background-resume, and disable it if a particular stream fails.
 8. Confirm purchase and premium article access are unchanged. Report any remaining ads by screen with a screenshot or corresponding log.
 
 Do not commit APK/XAPK files, proprietary decompiled assets, account data, or signing secrets. For new versions, repeat a DEX-method audit before widening compatibility.
@@ -55,28 +55,6 @@ vendor/purpose decisions are false after first launch, (2) they persist after re
 consent settings remain editable, (4) existing SDK and app-level decisions survive
 updating the patched app, and (5) PUR subscription and normal content access behave correctly.
 Never clear an existing app's data solely to test this without backing it up.
-
-
-## Video/audio preroll regression and fix (2026-11-28)
-
-The previous experimental preroll patch returned an **empty string** as the VAST tag.
-This caused some videos to close and return to the app's home screen; others played.
-On the inspected 7.15.2 DEX, the app's own `KAdManagerNoAds.u(...)` and `.x(...)`
-return **`null`**, not an empty string, for both media-ad tag requests.
-The podcast playback builder (`ac4.invokeSuspend`) checks for `null` before
-creating a Media3 `AdsConfiguration`: an empty string does not skip that step.
-
-The revised patch returns `null` from the two app-specific ad-tag methods.
-It does not patch player error handlers, video content URLs, playback state
-machines, purchases or account entitlements. This is still **experimental**.
-
-Device regression checklist (separate from other patches):
-
-1. Record at least two videos that previously returned to the home screen, plus two that already worked.
-2. Apply the new **dev** bundle to a fresh, unmodified kicker 7.15.2 (950) XAPK.
-3. Enable *Skip Kicker Media Prerolls* explicitly. Confirm no unexpected navigation, content start, seek, pause, end, replay, background/resume.
-4. Check podcasts/audio playback separately, including next/previous items.
-5. Compare with the original app; any playback failure is a release blocker. Keep the patch off by default until confirmed.
 
 ## Consent versus PUR onboarding
 
