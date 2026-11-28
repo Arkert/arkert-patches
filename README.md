@@ -26,7 +26,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.3.0](https://github.com/Arkert/arkert-patches/releases/tag/v1.3.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;10 patches total
+> **[v1.3.1](https://github.com/Arkert/arkert-patches/releases/tag/v1.3.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;10 patches total
 <details open>
 <summary>📦 Comunio&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
@@ -65,7 +65,7 @@ Click the button below, or manually add this repo url to Morphe Manager: https:/
 | [Hide Kicker In-Feed Ads](#hide-kicker-in-feed-ads) | Suppresses native advertisement rendering in article and feed lists. |  |
 | [Hide Kicker Interstitial Ads](#hide-kicker-interstitial-ads) | Prevents kicker interstitials from loading and interrupting navigation. |  |
 | [Hide Kicker Sticky Ads](#hide-kicker-sticky-ads) | Stops sticky bottom advertisements from being added to the screen. |  |
-| [Skip Kicker Media Prerolls](#skip-kicker-media-prerolls) | Experimental: skips generated video/audio ad URLs; may affect media playback. |  |
+| [Skip Kicker Media Prerolls](#skip-kicker-media-prerolls) | Experimental: omits video/audio ad tags; verify playback across videos and podcasts. |  |
 
 </details>
 
