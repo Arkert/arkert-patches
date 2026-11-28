@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/Arkert/arkert-patches/compare/v1.0.0...v1.1.0) (2026-11-28)
+
+### ✨ New Features
+
+* suppress Comunio interstitials and promotional notices ([2b9941a](https://github.com/Arkert/arkert-patches/commit/2b9941a7d484c011c07d10a411667272e49698d5))
+
 ## [1.1.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.0.0...v1.1.0-dev.1) (2026-11-28)
 
 ### ✨ New Features
