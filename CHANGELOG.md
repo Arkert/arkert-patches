@@ -1,3 +1,9 @@
+## [1.4.1](https://github.com/Arkert/arkert-patches/compare/v1.4.0...v1.4.1) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* prevent release backmerge conflicts ([96d9ec2](https://github.com/Arkert/arkert-patches/commit/96d9ec2faacef48270055e2abc90251c8e73be31))
+
 ## [1.4.0](https://github.com/Arkert/arkert-patches/compare/v1.3.1...v1.4.0) (2026-11-28)
 
 ### ✨ New Features

@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-11-28T11:46:17",
-  "description": "## [1.4.0](https://github.com/Arkert/arkert-patches/compare/v1.3.1...v1.4.0) (2026-11-28)\n\n### ✨ New Features\n\n* enable kicker media preroll suppression by default ([edd5776](https://github.com/Arkert/arkert-patches/commit/edd577607b435a5707887d09389a2d9acbca151f))",
-  "download_url": "https://github.com/Arkert/arkert-patches/releases/download/v1.4.0/patches-1.4.0.mpp",
+  "created_at": "2026-11-28T12:05:17",
+  "description": "## [1.4.1](https://github.com/Arkert/arkert-patches/compare/v1.4.0...v1.4.1) (2026-11-28)\n\n### 🐛 Bug Fixes\n\n* prevent release backmerge conflicts ([96d9ec2](https://github.com/Arkert/arkert-patches/commit/96d9ec2faacef48270055e2abc90251c8e73be31))",
+  "download_url": "https://github.com/Arkert/arkert-patches/releases/download/v1.4.1/patches-1.4.1.mpp",
   "signature_download_url": "",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "public_key": "bIbmw2gm+OE2WP/PCnvMHfSs+IKx2u9JFyrALd4kDVw="
 }
