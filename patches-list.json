@@ -1,11 +1,92 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.0.0",
+  "version": "1.1.0-dev.1",
   "patches": [
+    {
+      "name": "Hide Ad-Free Upsell",
+      "description": "Hides the in-app purchase announcement for ad-free packages.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "de.herrenabend_sport_verein.comuniodroid",
+          "name": "Comunio",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.12.86",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Hide Banner Ads",
       "description": "Prevents banner advertisements from loading in Comunio.",
       "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "de.herrenabend_sport_verein.comuniodroid",
+          "name": "Comunio",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.12.86",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Fullscreen Ads",
+      "description": "Prevents interstitial ads from interrupting Comunio.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "de.herrenabend_sport_verein.comuniodroid",
+          "name": "Comunio",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "1.12.86",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide Top Announcements",
+      "description": "Hides top announcements, including possible Plus promotions; may also hide important notices.",
+      "default": false,
       "category": null,
       "compatiblePackages": [
         {
