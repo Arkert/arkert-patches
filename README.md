@@ -27,7 +27,28 @@ https://github.com/Arkert/arkert-patches
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.4.3](https://github.com/Arkert/arkert-patches/releases/tag/v1.4.3)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;10 patches total
+> **[v1.5.0-dev.1](https://github.com/Arkert/arkert-patches/releases/tag/v1.5.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;11 patches total
+<details open>
+<summary>📦 kicker&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
+<br>
+
+**Package name:** `com.netbiscuits.kicker`
+
+**🎯 Supported versions:**
+
+| 7.15.2 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Auto-Reject Kicker Optional Tracking](#auto-reject-kicker-optional-tracking) | Experimental: refuses optional Usercentrics services only on a fresh first run. Skips existing SDK consent history; may not remove separate PUR onboarding. |  |
+| [Hide Kicker In-Feed Ads](#hide-kicker-in-feed-ads) | Suppresses native advertisement rendering in article and feed lists. |  |
+| [Hide Kicker Interstitial Ads](#hide-kicker-interstitial-ads) | Prevents kicker interstitials from loading and interrupting navigation. |  |
+| [Hide Kicker Sticky Ads](#hide-kicker-sticky-ads) | Stops sticky bottom advertisements from being added to the screen. |  |
+| [Skip Kicker Media Prerolls](#skip-kicker-media-prerolls) | Skips video and audio ad tags for kicker 7.15.2. |  |
+
+</details>
+
 <details open>
 <summary>📦 Comunio&nbsp;&nbsp;•&nbsp;&nbsp;6 patches</summary>
 <br>
@@ -47,26 +68,6 @@ https://github.com/Arkert/arkert-patches
 | [Hide Banner Ads](#hide-banner-ads) | Prevents banner advertisements from loading in Comunio. |  |
 | [Hide Fullscreen Ads](#hide-fullscreen-ads) | Prevents interstitial ads from interrupting Comunio. |  |
 | [Hide Top Announcements](#hide-top-announcements) | Hides top announcements, including possible Plus promotions; may also hide important notices. |  |
-
-</details>
-
-<details open>
-<summary>📦 kicker&nbsp;&nbsp;•&nbsp;&nbsp;4 patches</summary>
-<br>
-
-**Package name:** `com.netbiscuits.kicker`
-
-**🎯 Supported versions:**
-
-| 7.15.2 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Hide Kicker In-Feed Ads](#hide-kicker-in-feed-ads) | Suppresses native advertisement rendering in article and feed lists. |  |
-| [Hide Kicker Interstitial Ads](#hide-kicker-interstitial-ads) | Prevents kicker interstitials from loading and interrupting navigation. |  |
-| [Hide Kicker Sticky Ads](#hide-kicker-sticky-ads) | Stops sticky bottom advertisements from being added to the screen. |  |
-| [Skip Kicker Media Prerolls](#skip-kicker-media-prerolls) | Skips video and audio ad tags for kicker 7.15.2. |  |
 
 </details>
 

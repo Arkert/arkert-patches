@@ -1,7 +1,39 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.4.3",
+  "version": "1.5.0-dev.1",
   "patches": [
+    {
+      "name": "Auto-Reject Kicker Optional Tracking",
+      "description": "Experimental: refuses optional Usercentrics services only on a fresh first run. Skips existing SDK consent history; may not remove separate PUR onboarding.",
+      "default": false,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.netbiscuits.kicker",
+          "name": "kicker",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": null,
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "7.15.2",
+              "versionCodes": {
+                "ARM64_V8A": 950,
+                "ARMEABI_V7A": 950,
+                "X86_64": 950,
+                "X86": 950
+              },
+              "isExperimental": false,
+              "minSdk": 24,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Collapse Bottom Ad Slot",
       "description": "Collapses Comunio's bottom ad-only layout container to reclaim space.",
