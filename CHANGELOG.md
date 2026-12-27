@@ -1,32 +1,24 @@
-## [1.4.3](https://github.com/Arkert/arkert-patches/compare/v1.4.2...v1.4.3) (2026-11-28)
-
-### 🐛 Bug Fixes
-
-* flatten backmerge plugin configuration ([6434263](https://github.com/Arkert/arkert-patches/commit/64342636d277b29e03dd2951a3443cd0c8556088))
-
-## [1.4.2](https://github.com/Arkert/arkert-patches/compare/v1.4.1...v1.4.2) (2026-11-28)
-
-### 🐛 Bug Fixes
-
-* correct semantic-release backmerge config ([057f790](https://github.com/Arkert/arkert-patches/commit/057f7907b60acdd0802e18b02a2a6c13c54d6f1c))
-
-## [1.4.1](https://github.com/Arkert/arkert-patches/compare/v1.4.0...v1.4.1) (2026-11-28)
-
-### 🐛 Bug Fixes
-
-* prevent release backmerge conflicts ([96d9ec2](https://github.com/Arkert/arkert-patches/commit/96d9ec2faacef48270055e2abc90251c8e73be31))
-
-## [1.4.0](https://github.com/Arkert/arkert-patches/compare/v1.3.1...v1.4.0) (2026-11-28)
+## [1.5.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.4.3...v1.5.0-dev.1) (2026-11-28)
 
 ### ✨ New Features
 
-* enable kicker media preroll suppression by default ([edd5776](https://github.com/Arkert/arkert-patches/commit/edd577607b435a5707887d09389a2d9acbca151f))
-
-## [1.3.1](https://github.com/Arkert/arkert-patches/compare/v1.3.0...v1.3.1) (2026-11-28)
+* add experimental kicker optional tracking rejection ([87a1694](https://github.com/Arkert/arkert-patches/commit/87a16947421ce3581fcdbfbceafe509485a1b96c))
 
 ### 🐛 Bug Fixes
 
-* prevent kicker media playback aborts ([c8c6ec5](https://github.com/Arkert/arkert-patches/commit/c8c6ec55fbcf42a1161737c7cfbac45024f520be))
+* use null ad tags to avoid kicker media playback aborts ([9f1cf94](https://github.com/Arkert/arkert-patches/commit/9f1cf94c8842b5b9772580fd838c888fce231842))
+
+## [1.4.0-dev.2](https://github.com/Arkert/arkert-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-11-28)
+
+### 🐛 Bug Fixes
+
+* use null ad tags to avoid kicker media playback aborts ([9f1cf94](https://github.com/Arkert/arkert-patches/commit/9f1cf94c8842b5b9772580fd838c888fce231842))
+
+## [1.4.0-dev.1](https://github.com/Arkert/arkert-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-11-28)
+
+### ✨ New Features
+
+* add experimental kicker optional tracking rejection ([87a1694](https://github.com/Arkert/arkert-patches/commit/87a16947421ce3581fcdbfbceafe509485a1b96c))
 
 ## [1.3.0](https://github.com/Arkert/arkert-patches/compare/v1.2.0...v1.3.0) (2026-11-28)
 
